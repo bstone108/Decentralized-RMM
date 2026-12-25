@@ -2,7 +2,7 @@ module github.com/bstone108/Decentralized-RMM
 
 go 1.26.0
 
-toolchain go1.26.10
+toolchain go1.26.12
 
 require (
 	github.com/dgraph-io/badger/v4 v4.2.0
